@@ -1,17 +1,30 @@
 {
-	"geode": "{{ geode }}",
+	"geode": "v4.4.0",
 	"gd": {
 		"win": "2.2091",
 		"android": "2.2091",
 		"mac": "2.2091",
 		"ios": "2.2091"
 	},
-	"id": "{{ id }}",
-	"name": "{{ name }}",
-	"version": "{{ version }}",
-	"developer": "{{ developer }}",
-	"description": "{{ description }}",
+	"id": "nexos.nexsflow",
+	"name": "NexsFlow",
+	"version": "v1.0.0",
+	"developer": "NexosFGD",
+	"description": "Improve your clicking skills in Geometry Dash! Track your CPS, click streaks, and progress with a professional in-game overlay. Press F9 to open settings.",
+	"details": {
+		"features": [
+			"Real-time CPS tracking with visual indicator",
+			"Click streak counter",
+			"Progress bar towards target CPS",
+			"Detailed statistics (peak CPS, average, total clicks)",
+			"Left and right click tracking",
+			"Customizable indicator appearance",
+			"Session and attempt tracking"
+		]
+	},
 	"dependencies": {
 		"geode.node-ids": ">=v1.23.3"
-	}
+	},
+	"repository": "https://github.com/NexosFGD/NexsFlow",
+	"tags": ["gameplay", "stats", "clicking", "improvement", "cps"]
 }
